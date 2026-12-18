@@ -10,7 +10,7 @@
 4. **Углубление.** Для выбранного вопроса ищем аналоги, научные статьи, технические отчёты и противоречащие данные, в том числе за прошлые годы.
 5. **Синтез.** Фиксируем вывод, границы его применимости и открытые вопросы. При появлении новых данных возвращаемся к теме.
 
-Первые два этапа реализованы в [service-it-digest](service-it-digest/SKILL.md). За постановку вопроса отвечает [research-discovery](research-discovery/SKILL.md). [research-prior-art](research-prior-art/SKILL.md) собирает каталог источников под выбранный вопрос. Синтез запланирован. Каждый следующий навык размещаем в отдельном подкаталоге research/.
+Первые два этапа реализованы в [service-it-digest](service-it-digest/SKILL.md). За постановку вопроса отвечает [research-discovery](research-discovery/SKILL.md). [research-prior-art](research-prior-art/SKILL.md) собирает каталог источников под выбранный вопрос. [study-paper](study-paper/SKILL.md) разбирает выбранную публикацию и её применимость к эксплуатации. Синтез запланирован. Каждый следующий навык размещаем в отдельном подкаталоге research/.
 
 ## Как запустить
 
@@ -47,3 +47,9 @@
 > Прочитай research/research-prior-art/SKILL.md. По заданию post-change-validation найди инженерные кейсы, научные работы и отрицательные результаты. Покажи, где можно сравнить обе проверки на одном изменении.
 
 Входом служит задание из `.hst/research/discovery/` или самостоятельный вопрос. Каталог сохраняется в `.hst/research/prior-art/<topic-id>.md`.
+
+## Разбор статьи
+
+> Прочитай research/study-paper/SKILL.md. Разбери P08 из post-change-validation в режиме Review. Какие выводы можно перенести на приёмку изменений?
+
+Можно передать PDF, DOI или ссылку напрямую. Режимы — Skim, Deep, Survey, Review, Implement, Teach. Карточка, доказательства и оценка хранятся в .hst/research/papers/<slug>/, сравнения — в .hst/research/comparisons/.
